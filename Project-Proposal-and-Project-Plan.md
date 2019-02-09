@@ -92,5 +92,3 @@ Handling multiple branches, merging version and diffing files.
 **Pradeepika:** User authentication, handling branches for the project.
 **Sindhusha:** discovering repositories of the user, handling merging and diff of files.
 **Sravan:** handling init, clone, add commands, handling collaboration of users.
-
-## Burndown Chart:
