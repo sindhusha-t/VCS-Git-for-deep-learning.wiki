@@ -45,30 +45,31 @@ Scope of our project is to reduce redundancy in version control and help users t
 * Creating a new environment for each run of experiment.
 
 ## Related Work:
-
+1. Github:
+Github is a DVCS(Distributed version control system) used for tracking changes to the files and allows multiple developers to work simultaneously. 
 ## Bibliography:
 
 ## Project Plan:
 
 ## Prioritized Features/Technologies:
 
+## Project Increment 1:
+Analysis of features and internal functionality. 
 
-## Project Increment 1: Creating git-like VCS that can group an experiment or set of artifacts into a single version
+## Project Increment 2:
+User registration and authentication/login requests to be handled.
 ### Stories (Issues):
 ### Service Design:
 ### Service Implementation:
 
-## Project Increment 2: 
-### Stories (Issues):
-### Service Design:
-### Service Implementation:
-
-## Project Increment 3:
+## Project Increment 3: 
+Discovering repositories for the user, handling few of the commands like init, pull, push, commit, add, clone with the new functionality that handles the set of artifacts as a single version.
 ### Stories (Issues):
 ### Service Design:
 ### Service Implementation:
 
 ## Project Increment 4:
+Handling multiple branches, merging version and diffing files. 
 ### Stories (Issues):
 ### Service Design:
 ### Service Implementation:
