@@ -156,9 +156,9 @@ commit object contains full details of the experiment run and its versions used 
 ![](https://github.com/sindhusha-t/VCS-Git-for-deep-learning/raw/master/Screenshots/Increment-1_files/dlv%20commit.png)
 
 ### GitHub links for the commands:
-1) ![](https://github.com/sindhusha-t/VCS-Git-for-deep-learning/blob/sravan/dlv_init.py)
-2) ![](https://github.com/sindhusha-t/VCS-Git-for-deep-learning/blob/pradeepika/dlv_add.py)
-3) ![](https://github.com/sindhusha-t/VCS-Git-for-deep-learning/blob/Dinesh_project/dlv_commit.py)
+1) [dlv init](https://github.com/sindhusha-t/VCS-Git-for-deep-learning/blob/sravan/dlv_init.py)
+2) [dlv add](https://github.com/sindhusha-t/VCS-Git-for-deep-learning/blob/pradeepika/dlv_add.py)
+3) [dlv commit](https://github.com/sindhusha-t/VCS-Git-for-deep-learning/blob/Dinesh_project/dlv_commit.py)
 
 ### UML Data Flow Diagram:
 ![](https://github.com/sindhusha-t/VCS-Git-for-deep-learning/raw/pradeepika/VCS%20for%20Deep%20learning.png)
