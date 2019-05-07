@@ -83,5 +83,5 @@ Heroku
 2) Reverting back to the previous commit.
 
 ## Links:
-Video: https://www.youtube.com/watch?v=p0Z6mslp40o
+Video: https://www.youtube.com/watch?v=p0Z6mslp40o    
 PPT: https://drive.google.com/open?id=15k_qQV8vwhH7z8nJcK1RgbNCV03Ee_KC
