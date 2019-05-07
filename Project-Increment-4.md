@@ -38,5 +38,46 @@ The main aim of the project is to develop a version control system for deep lear
 1) Creating Basic User Interface for Deep learning Version control system.   
 2) User can Register and Authenticate into DLV.    
 3) After Login User can upload files/repositories to the server.   
-4) After login User can view List of repositories.    
-5) On click of the repository -> It shows the status and history of the files in the repository.    
+
+## Project Increment - 4:
+1) Improving the User Interface and to clear all console errors
+2) After login User can view List of repositories.    
+3) On click of the repository -> It shows the status and history of the files in the repository.    
+4) Frequent polling of status GET request for every 30sec to get list of modified files.
+5) Updating all details about the repository( list,status, history) after user clicks the commit.
+
+## System Architecture:
+
+## Sequence Diagram:
+
+## Technologies used:
+Angular
+NodeJS
+ExpressJS
+MongoDB
+Python and Flask
+Heroku
+
+## Screenshots:
+### Initial set of commands execution:
+
+
+### First Web Interface:
+
+
+### Final Web interface:
+
+
+## Future Work:
+1) Implementing search commmand.
+2) Reverting back to the previous commit.
+
+## Links:
+Video: https://www.youtube.com/watch?v=p0Z6mslp40o
+PPT: https://drive.google.com/open?id=15k_qQV8vwhH7z8nJcK1RgbNCV03Ee_KC
+
+## Team Responsibilities:
+1) Sindhusha Tiyyagura:
+2) Pradeepika Kolluru:
+3) Sravan kumar Pagadala:
+4) Dinesh kumar Kusam:
